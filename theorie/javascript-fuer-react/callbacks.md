@@ -86,13 +86,14 @@ const applyTwice = (fn, value) => fn(fn(value));
 
 console.log(applyTwice((x) => x + 3, 1));// 7 -> zuerst wird fn(1) berechnet (= 4), dann fn(4) (= 7)
 console.log(applyTwice((s) => s + '!', 'Hallo')); // Hallo!!
+
 ```
 {% endtab %}
 {% endtabs %}
 
 ### Übung 3: Callbacks in React
 
-In React übergibst du Event-Handler als Callbacks an Elemente wie `<button>`. React ruft sie auf, sobald der Event eintritt.
+In React wirst du Event-Handler als Callbacks an Elemente wie `<button>` übergeben. React ruft sie auf, sobald der Event eintritt.
 
 {% tabs %}
 {% tab title="Aufgabe" %}
