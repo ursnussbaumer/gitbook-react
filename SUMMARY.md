@@ -44,8 +44,8 @@
 
 ## Praxis
 
-* [Expense Tracker](praxis/expense-tracker.md)
-  * [Musterlösung](praxis/musterlosung.md)
+* [Expense Tracker](praxis/expense-tracker/README.md)
+  * [Musterlösung](praxis/expense-tracker/musterlosung.md)
 
 ## Fortgeschrittene Themen
 

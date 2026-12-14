@@ -14,7 +14,7 @@ Statt wie bisher den DOM-Baum Schritt für Schritt selbst zu verändern, beschre
 
 ## Auftrag
 
-Die Lernenden werden zu Beginn von ihrem Ausbilder begleitet und in die [Theorie](theorie/ubersicht.md) eingeführt. Jedes Theorie-Kapitel endet mit einer geführten Aufgabe oder einem «Teste dich». Nach vier bis fünf Tagen setzen die Lernenden das Gelernte in der [Praxisaufgabe Expense Tracker](praxis/expense-tracker.md) selbständig um. Danach folgen die [fortgeschrittenen Themen](fortgeschrittene-themen/useeffect.md).
+Die Lernenden werden zu Beginn von ihrem Ausbilder begleitet und in die [Theorie](theorie/ubersicht.md) eingeführt. Jedes Theorie-Kapitel endet mit einer geführten Aufgabe oder einem «Teste dich». Nach vier bis fünf Tagen setzen die Lernenden das Gelernte in der [Praxisaufgabe Expense Tracker](praxis/expense-tracker/) selbständig um. Danach folgen die [fortgeschrittenen Themen](fortgeschrittene-themen/useeffect.md).
 
 ### Alternative: Selbststudium
 
@@ -22,14 +22,14 @@ Alternativ können die Inhalte durch die Lernenden auch im Selbststudium erarbei
 
 ### Zeitplan
 
-| Tag     | Inhalt                                                                  |
-| ------- | ----------------------------------------------------------------------- |
-| 1       | React einordnen, JavaScript für React, Projekt mit Vite aufsetzen        |
-| 2       | Komponenten und JSX, Props                                               |
-| 3       | State und Listen, Events und Formulare                                   |
-| 4       | Bedingtes Rendern, Start Praxisaufgabe Expense Tracker                    |
-| 5       | Praxisaufgabe Expense Tracker                                            |
-| 6 – 7   | Fortgeschrittene Themen (useEffect, Daten laden, eigene Hooks, Build)    |
+| Tag   | Inhalt                                                                |
+| ----- | --------------------------------------------------------------------- |
+| 1     | React einordnen, JavaScript für React, Projekt mit Vite aufsetzen     |
+| 2     | Komponenten und JSX, Props                                            |
+| 3     | State und Listen, Events und Formulare                                |
+| 4     | Bedingtes Rendern, Start Praxisaufgabe Expense Tracker                |
+| 5     | Praxisaufgabe Expense Tracker                                         |
+| 6 – 7 | Fortgeschrittene Themen (useEffect, Daten laden, eigene Hooks, Build) |
 
 ## Zielgruppe
 
