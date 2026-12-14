@@ -1,5 +1,5 @@
 ---
-description: Lernzielkontrolle (Destructuring, Spread, Array-Methoden, Module).
+description: Lernzielkontrolle (Arrow Functions, Callbacks, Destructuring, Spread, Array-Methoden, Module).
 icon: golf-flag-hole
 ---
 
@@ -8,6 +8,76 @@ icon: golf-flag-hole
 ## Aufgabe 1
 
 Zum Aufwärmen.
+
+{% tabs %}
+{% tab title="Aufgabe" %}
+Schreibe die folgende Funktion als Arrow Function in der kürzestmöglichen Form (mit impliziter Rückgabe).
+
+```javascript
+function createExpense(title, amount) {
+  return { title: title, amount: amount };
+}
+```
+{% endtab %}
+
+{% tab title="Lösung" %}
+```javascript
+const createExpense = (title, amount) => ({ title: title, amount: amount });
+
+console.log(createExpense("Kino", 18)); // { title: "Kino", amount: 18 }
+```
+
+Die runden Klammern um das Objekt sind zwingend. Ohne sie würden die geschweiften Klammern als Funktionskörper gelesen, und es gäbe einen `SyntaxError`.
+{% endtab %}
+{% endtabs %}
+
+## Aufgabe 2
+
+Gegeben ist die folgende Higher-Order Function. Sie wendet den Callback `fn` auf jeden Preis an und gibt die Ergebnisse als neues Array zurück.
+
+```javascript
+const applyToAll = (prices, fn) => {
+  const result = [];
+  for (const p of prices) {
+    result.push(fn(p));
+  }
+  return result;
+};
+```
+
+{% tabs %}
+{% tab title="Aufgabe" %}
+Rufe `applyToAll` mit den Preisen `[20, 50, 8]` so auf, dass alle Preise um 10 % reduziert werden. Übergib den Callback als Arrow Function.
+{% endtab %}
+
+{% tab title="Lösung" %}
+```javascript
+const reduziert = applyToAll([20, 50, 8], (p) => p * 0.9);
+console.log(reduziert); // [18, 45, 7.2]
+```
+{% endtab %}
+{% endtabs %}
+
+{% tabs %}
+{% tab title="Frage" %}
+Weshalb funktioniert der folgende Aufruf nicht? Wie lautet er richtig?
+
+```javascript
+const halbieren = (p) => p / 2;
+applyToAll([20, 50, 8], halbieren());
+```
+{% endtab %}
+
+{% tab title="Antwort" %}
+Mit `halbieren()` wird die Funktion sofort aufgerufen (ohne Argument, Ergebnis `NaN`). An `applyToAll` wird also nur dieser Wert übergeben und keine Funktion, deshalb folgt der Fehler `TypeError: fn is not a function`. Richtig ist die **Referenz** auf die Funktion:
+
+```javascript
+applyToAll([20, 50, 8], halbieren); // [10, 25, 4]
+```
+{% endtab %}
+{% endtabs %}
+
+## Aufgabe 3
 
 {% tabs %}
 {% tab title="Aufgabe" %}
@@ -25,7 +95,7 @@ const { title, date } = transaction;
 {% endtab %}
 {% endtabs %}
 
-## Aufgabe 2
+## Aufgabe 4
 
 {% tabs %}
 {% tab title="Aufgabe" %}
@@ -43,7 +113,7 @@ const b = [...a, "z"];
 {% endtab %}
 {% endtabs %}
 
-## Aufgabe 3
+## Aufgabe 5
 
 {% tabs %}
 {% tab title="Aufgabe" %}
@@ -62,7 +132,7 @@ const gross = namen.map((n) => n.toUpperCase());
 {% endtab %}
 {% endtabs %}
 
-## Aufgabe 4
+## Aufgabe 6
 
 Gegeben ist folgende Liste von Transaktionen:
 
@@ -89,7 +159,7 @@ const totalAusgaben = transactions
 {% endtab %}
 {% endtabs %}
 
-## Aufgabe 5
+## Aufgabe 7
 
 {% tabs %}
 {% tab title="Frage" %}
@@ -101,7 +171,7 @@ Weshalb schreibt man in React `[...liste].sort(...)` statt nur `liste.sort(...)`
 {% endtab %}
 {% endtabs %}
 
-## Aufgabe 6
+## Aufgabe 8
 
 {% tabs %}
 {% tab title="Frage" %}
