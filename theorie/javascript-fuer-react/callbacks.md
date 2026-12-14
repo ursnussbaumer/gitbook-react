@@ -17,7 +17,7 @@ console.log(list[1]('anna'));       // ANNA
 
 ## Funktionen als Argument übergeben
 
-Eine Funktion, die eine andere Funktion als Argument erhält (oder zurückgibt), heisst _**Higher-Order Function**_. Die übergebene Funktion nennt man _**Callback.**_&#x20;
+Eine Funktion, die eine andere Funktion als Argument erhält (oder zurückgibt), heisst _**Higher-Order Function**_. Die übergebene Funktion nennt man _**Callback.**_
 
 Die aufgerufene Funktion ruft die Callback-Funktion auf, wenn sie es für richtig hält (sie "ruft zurück").
 
@@ -34,11 +34,11 @@ repeat(3, (i) => console.log(`Round ${i + 1}`));
 // Round 3
 ```
 
-Die Higher-Order Funktion (`repeat`) entscheidet, _wann_ der Callback (`action`) aufgerufen wird und mit welchem Argument. Der Aufrufer bestimmt mit dem Parameter `times`, _wie oft_, und mit dem Callback, _was_ passiert.&#x20;
+Die Higher-Order Funktion (`repeat`) entscheidet, _wann_ der Callback (`action`) aufgerufen wird und mit welchem Argument. Der Aufrufer bestimmt mit dem Parameter `times`, _wie oft_, und mit dem Callback, _was_ passiert.
 
-⛔️**Achtung:** Immer die **Referenz** übergeben, nicht die Funktion aufrufen:&#x20;
+⛔️**Achtung:** Immer die **Referenz** übergeben, nicht die Funktion aufrufen:
 
-* Bei `repeat(3, log)` wird die Funktion selbst übergeben (als Referenz).&#x20;
+* Bei `repeat(3, log)` wird die Funktion selbst übergeben (als Referenz).
 * Bei `repeat(3, log())` hingegen wird `log` sofort aufgerufen und nur deren Rückgabewert (oft `undefined`) übergeben.
 
 ```javascript
@@ -50,7 +50,7 @@ repeat(2, log());  // wrong: calls log() immediately (prints "Step undefined"),
 ```
 
 {% hint style="info" %}
-**Beachte:** Auch die in React wichtigen Array-Methoden `map` , `filter` , `sort` und `reduce`, die wir später anschauen,  sind nichts anderes als Higher-Order Functions mit Callbacks.
+**Beachte:** Auch die in React wichtigen Array-Methoden `map` , `filter` , `sort` und `reduce`, die wir später anschauen, sind nichts anderes als Higher-Order Functions mit Callbacks.
 {% endhint %}
 
 ## Übungsaufgaben
@@ -84,11 +84,9 @@ Was ergibt `applyTwice((x) => x + 3, 1)`?
 ```javascript
 const applyTwice = (fn, value) => fn(fn(value));
 
-console.log(applyTwice((x) => x + 3, 1));       // 7
+console.log(applyTwice((x) => x + 3, 1));// 7 -> zuerst wird fn(1) berechnet (= 4), dann fn(4) (= 7)
 console.log(applyTwice((s) => s + '!', 'Hallo')); // Hallo!!
 ```
-
-Zuerst wird `fn(1)` berechnet (= 4), dann `fn(4)` (= 7).
 {% endtab %}
 {% endtabs %}
 
