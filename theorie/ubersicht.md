@@ -37,7 +37,7 @@ function Counter() {
 }
 ```
 
-**Array-Destrukturierung**
+**Hinweis: Array-Destrukturierung**
 
 Das Konstrukt `const [count, setCount]` ist nicht etwa die Deklaration eines mehrdimensionalen Arrays sondern es ist ein eindimensionales Array, dessen Elemente in einer Zeile auf zwei Variablen verteilt werden. Die Zeile `const [count, setCount] = useState(0);` ist exakt dasselbe wie:
 
