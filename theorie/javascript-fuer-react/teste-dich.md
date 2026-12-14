@@ -1,5 +1,6 @@
 ---
 description: Lernzielkontrolle (Destructuring, Spread, Array-Methoden, Module).
+icon: golf-flag-hole
 ---
 
 # Teste dich
