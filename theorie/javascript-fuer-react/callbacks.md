@@ -50,7 +50,7 @@ repeat(2, log());  // wrong: calls log() immediately (prints "Step undefined"),
 ```
 
 {% hint style="info" %}
-**Beachte:** Auch die in React wichtigen Array-Methoden `map` , `filter` , `sort` und `reduce`, die wir später anschauen, sind nichts anderes als Higher-Order Functions mit Callbacks.
+Die Array-Methoden `map` , `filter` , `sort` und `reduce`, die du mit React oft verwenden wirst, sind nichts anderes als Higher-Order Functions mit Callbacks.
 {% endhint %}
 
 ## Übungsaufgaben
