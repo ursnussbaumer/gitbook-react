@@ -132,7 +132,7 @@ Welche Funktionsform wählst du und warum? Schreibe die Methode.
 {% endtab %}
 
 {% tab title="Lösung" %}
-Wähle eine klassische Funktion, keine Arrow Function:&#x20;
+Wähle eine klassische Funktion, keine Arrow Function. Hier in der **Methodenschreibweise** `sayName() { … }`, der Kurzform von `sayName: function () { … }`. Bezüglich `this` verhält sie sich genau gleich wie eine klassische Funktion:&#x20;
 
 ```javascript
 const user = {
