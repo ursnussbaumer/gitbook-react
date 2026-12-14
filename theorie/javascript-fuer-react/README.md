@@ -5,9 +5,10 @@ icon: book-open-lines
 
 # JavaScript für React
 
-React ist «nur» JavaScript. Ein paar moderne Sprachelemente kommen in React-Code aber so oft vor, dass du sie sicher beherrschen solltest. Die meisten kennst du schon aus dem GitBook «JavaScript» – hier eine kurze Auffrischung.
+React ist zwar «nur» JavaScript. Einige moderne Sprachelemente von JavaScript sind in React-Code aber so zentral, dass du sie sicher beherrschen solltest.&#x20;
 
-* **Arrow Functions** – kennst du bereits aus dem GitBook «JavaScript» (Kapitel _Arrow Functions_).
+Vieles kennst du schon aus dem GitBook «JavaScript», in diesem Kapitel folgen einige wichtige  Ergänzungen:&#x20;
+
 * [Destructuring und Spread](destructuring-und-spread.md)
 * [Array-Methoden map, filter, sort, reduce](array-methoden.md)
 * [Module: import und export](module.md)
