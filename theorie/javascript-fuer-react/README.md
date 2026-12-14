@@ -9,6 +9,9 @@ React ist zwar «nur» JavaScript. Einige moderne Sprachelemente von JavaScript 
 
 Vieles kennst du schon aus dem GitBook «JavaScript», in diesem Kapitel folgen einige wichtige  Ergänzungen:&#x20;
 
+* [Arrow Functions](arrow-functions.md)
+* [Arrow Functions vs klassische Funktionen](arrow-functions-vs-klassische-funktionen.md)
+* [Callbacks](callbacks.md)
 * [Destructuring und Spread](destructuring-und-spread.md)
 * [Array-Methoden map, filter, sort, reduce](array-methoden.md)
 * [Module: import und export](module.md)

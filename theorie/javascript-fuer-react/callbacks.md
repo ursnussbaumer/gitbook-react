@@ -44,7 +44,8 @@ Die Higher-Order Funktion (`repeat`) entscheidet, _wann_ der Callback (`action`)
 ```javascript
 const log = (i) => console.log('Step', i);
 repeat(2, log);    // correct: passes the function
-repeat(2, log());  // wrong: calls log() immediately, passes undefined
+repeat(2, log());  // wrong: calls log() immediately (prints "Step undefined"),
+                   // then passes its return value undefined
                    // -> TypeError: action is not a function
 ```
 
