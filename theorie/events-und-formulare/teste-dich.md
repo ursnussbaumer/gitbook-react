@@ -1,5 +1,8 @@
 ---
-description: Lernzielkontrolle (Events, Formulare, State nach oben heben, abgeleitete Werte).
+description: >-
+  Lernzielkontrolle (Events, Formulare, State nach oben heben, abgeleitete
+  Werte).
+icon: golf-flag-hole
 ---
 
 # Teste dich
@@ -28,7 +31,7 @@ Der folgende Button soll beim Klicken die Ausgabe mit der id `5` löschen. Statt
 
 {% tabs %}
 {% tab title="Frage" %}
-Ein Lernender beschwert sich: «Wenn ich im Formular auf *Hinzufügen* klicke, blinkt die Seite kurz und meine Liste ist wieder leer.» Was hat er vergessen?
+Ein Lernender beschwert sich: «Wenn ich im Formular auf _Hinzufügen_ klicke, blinkt die Seite kurz und meine Liste ist wieder leer.» Was hat er vergessen?
 {% endtab %}
 
 {% tab title="Antwort" %}

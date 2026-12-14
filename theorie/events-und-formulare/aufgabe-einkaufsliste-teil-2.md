@@ -1,5 +1,6 @@
 ---
-description: 'Formulareingaben mit onChange und onSubmit verarbeiten.'
+description: Formulareingaben mit onChange und onSubmit verarbeiten.
+icon: cart-shopping
 ---
 
 # Aufgabe Einkaufsliste Teil 2

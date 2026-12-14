@@ -1,5 +1,6 @@
 ---
 description: Die Benutzeroberfläche aus eigenen Bausteinen zusammensetzen.
+icon: book-open-lines
 ---
 
 # Komponenten und JSX

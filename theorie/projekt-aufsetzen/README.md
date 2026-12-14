@@ -1,5 +1,6 @@
 ---
 description: Mit Vite ein neues React-Projekt erstellen und starten.
+icon: book-open-lines
 ---
 
 # Projekt aufsetzen

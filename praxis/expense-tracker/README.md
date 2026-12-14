@@ -2,6 +2,7 @@
 description: >-
   Praxisaufgabe: Einnahmen und Ausgaben erfassen, zusammenfassen, filtern und
   sortieren.
+icon: person-digging
 ---
 
 # Expense Tracker

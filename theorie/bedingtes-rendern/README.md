@@ -1,5 +1,6 @@
 ---
 description: Elemente abhängig vom State anzeigen oder ausblenden.
+icon: book-open-lines
 ---
 
 # Bedingtes Rendern

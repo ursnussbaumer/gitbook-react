@@ -1,3 +1,7 @@
+---
+icon: book-open-lines
+---
+
 # Übersicht
 
 React ist eine JavaScript-Bibliothek zum Bauen von Benutzeroberflächen. Sie wurde von Facebook (heute Meta) entwickelt und 2013 als Open Source veröffentlicht. Heute ist React eine der meistverwendeten Technologien für Web-Frontends.
@@ -33,9 +37,9 @@ function Counter() {
 }
 ```
 
-**Array-Destrukturierung**&#x20;
+**Array-Destrukturierung**
 
-Das Konstrukt  `const [count, setCount]` ist nicht etwa die Deklaration eines mehrdimensionalen Arrays sondern es ist ein eindimensionales Array, dessen Elemente in einer Zeile auf zwei Variablen verteilt werden. Die Zeile `const [count, setCount] = useState(0);` ist exakt dasselbe wie:&#x20;
+Das Konstrukt `const [count, setCount]` ist nicht etwa die Deklaration eines mehrdimensionalen Arrays sondern es ist ein eindimensionales Array, dessen Elemente in einer Zeile auf zwei Variablen verteilt werden. Die Zeile `const [count, setCount] = useState(0);` ist exakt dasselbe wie:
 
 ```javascript
 const state = useState(0);
@@ -43,7 +47,7 @@ const count = state[0];     // aktueller Zustandswert (startet bei 0)
 const setCount = state[1];  // Funktion, um den Wert zu ändern
 ```
 
-☝️Das kann mit jedem Array gemacht werden:  `const [a, b] = [10, 20]; // a = 10, b = 20`
+☝️Das kann mit jedem Array gemacht werden: `const [a, b] = [10, 20]; // a = 10, b = 20`
 
 {% hint style="info" %}
 Aber keine Sorge, wenn du das noch nicht alles verstehst. In den nächsten Kapiteln lernst du jeden Teil davon kennen: Komponenten, JSX, Events und State.

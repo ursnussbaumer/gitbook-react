@@ -1,5 +1,6 @@
 ---
 description: Eine eigene Komponente mit JSX schreiben und in App.jsx einbinden.
+icon: address-card
 ---
 
 # Aufgabe Visitenkarte

@@ -1,5 +1,6 @@
 ---
 description: Wo steht React im Vergleich zu anderen Frontend-Technologien?
+icon: book-open-lines
 ---
 
 # React einordnen

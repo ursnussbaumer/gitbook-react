@@ -1,5 +1,6 @@
 ---
 description: Daten über Props an eine Kindkomponente weitergeben.
+icon: credit-card-front
 ---
 
 # Aufgabe ExpenseCard
@@ -126,7 +127,7 @@ Darf die Komponente `ExpenseCard` den Wert von `amount` verändern, z.B. mit `am
 {% endtab %}
 
 {% tab title="Antwort" %}
-Nein. Props sind nur lesbar (*read-only*). Sie gehören der Elternkomponente. Werte, die sich ändern, gehören in den State.
+Nein. Props sind nur lesbar (_read-only_). Sie gehören der Elternkomponente. Werte, die sich ändern, gehören in den State.
 {% endtab %}
 {% endtabs %}
 
@@ -136,5 +137,5 @@ Ergänze die Komponente um ein Prop `type` mit den Werten `"expense"` oder `"inc
 
 {% hint style="info" %}
 Tipp: Mit einem Template Literal kannst du die CSS-Klasse abhängig vom Prop setzen:\
-`` className={`expense-card ${type}`} ``
+``className={`expense-card ${type}`}``
 {% endhint %}

@@ -1,5 +1,6 @@
 ---
 description: Elemente bedingt anzeigen, Einträge löschen und abhaken.
+icon: cart-shopping
 ---
 
 # Aufgabe Einkaufsliste Teil 3

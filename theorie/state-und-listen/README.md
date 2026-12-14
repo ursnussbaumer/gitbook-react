@@ -1,5 +1,6 @@
 ---
 description: Daten speichern, die sich ändern, und Listen anzeigen.
+icon: book-open-lines
 ---
 
 # State und Listen

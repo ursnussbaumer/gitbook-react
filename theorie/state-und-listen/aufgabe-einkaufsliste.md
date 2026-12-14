@@ -1,10 +1,11 @@
 ---
-description: 'Eine Einkaufsliste mit useState verwalten und mit map() rendern.'
+description: Eine Einkaufsliste mit useState verwalten und mit map() rendern.
+icon: cart-shopping
 ---
 
 # Aufgabe Einkaufsliste
 
-Erinnerst du dich an die *Aufgabe Einkaufsliste* aus dem GitBook «JavaScript»? Dort hast du jedes `li` mit `createElement()` und `appendChild()` selbst in den DOM eingefügt. Jetzt baust du die Liste mit React – und wirst sehen, wie viel einfacher das geht.
+Erinnerst du dich an die _Aufgabe Einkaufsliste_ aus dem GitBook «JavaScript»? Dort hast du jedes `li` mit `createElement()` und `appendChild()` selbst in den DOM eingefügt. Jetzt baust du die Liste mit React – und wirst sehen, wie viel einfacher das geht.
 
 In diesem ersten Teil fügt ein Klick auf einen Button ein zufälliges Produkt hinzu. In den nächsten Kapiteln baust du die Liste weiter aus.
 

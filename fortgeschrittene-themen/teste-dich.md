@@ -1,5 +1,6 @@
 ---
 description: Lernzielkontrolle (useEffect, Daten laden, eigene Hooks, Build).
+icon: golf-flag-hole
 ---
 
 # Teste dich

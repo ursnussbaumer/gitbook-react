@@ -1,5 +1,6 @@
 ---
 description: Das erste eigene React-Projekt erstellen, starten und anpassen.
+icon: hand-wave
 ---
 
 # Aufgabe Hallo React
@@ -67,7 +68,7 @@ Weshalb musstest du den Browser nach dem Speichern nicht neu laden?
 {% endtab %}
 
 {% tab title="Antwort" %}
-Der Dev-Server von Vite erkennt Änderungen an den Dateien und aktualisiert die Seite im Browser automatisch (*Hot Module Replacement*).
+Der Dev-Server von Vite erkennt Änderungen an den Dateien und aktualisiert die Seite im Browser automatisch (_Hot Module Replacement_).
 {% endtab %}
 {% endtabs %}
 
