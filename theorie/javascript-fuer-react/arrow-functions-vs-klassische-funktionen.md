@@ -37,7 +37,7 @@ Verwende Arrow Functions nicht als Objektmethoden und nicht als Event-Handler, w
 
 ## Unterschied 2: Hoisting
 
-Die Deklaration einer klassischen Funktion wird bei Ausführung des Programms samt Funktionskörper nach oben gezogen (_Hoisting_): **Die Funktion kann deshalb vor ihrer Definition aufgerufen werden**. Arrow Functions sind immer Ausdrücke, meist einer Variablen zugewiesen oder direkt als Argument übergeben. Bei `const` oder `let` gilt die _Temporal Dead Zone_: **Ein Zugriff vor der Zeile mit der Zuweisung löst einen `ReferenceError` aus**.
+Eine **Function Declaration** (`function name() { … }`) wird bei Ausführung des Programms samt Funktionskörper nach oben gezogen (_Hoisting_): **Die Funktion kann deshalb vor ihrer Definition aufgerufen werden**. Arrow Functions sind immer Ausdrücke, meist einer Variablen zugewiesen oder direkt als Argument übergeben. Bei `const` oder `let` gilt die _Temporal Dead Zone_: **Ein Zugriff vor der Zeile mit der Zuweisung löst einen `ReferenceError` aus**.
 
 ```javascript
 console.log(square(4)); // 16 - declaration is hoisted
@@ -81,7 +81,7 @@ var formatWind = function (kmh) {
 
 ## Unterschiede im Überblick
 
-| Merkmal               | Klassische Funktion                                | Arrow Funktion                                      |
+| Merkmal               | Klassische Funktion                                | Arrow Function                                      |
 | --------------------- | -------------------------------------------------- | --------------------------------------------------- |
 | `this`                | Abhängig vom Aufruf                                | Lexikalisch von der Umgebung geerbt                 |
 | Hoisting              | Declaration: vollständig gehoistet                 | Nicht nutzbar vor der Zuweisung (`const`)           |
@@ -111,7 +111,7 @@ const greet = () => 'Hi'
 ```
 {% endtab %}
 
-{% tab title="Second Tab" %}
+{% tab title="Lösung" %}
 Es wird ein **ReferenceError** verursacht.&#x20;
 
 ```
@@ -132,7 +132,7 @@ Welche Funktionsform wählst du und warum? Schreibe die Methode.
 {% endtab %}
 
 {% tab title="Lösung" %}
-Wähle eine klassische Funktion, keine Arrow Function:&#x20;
+Wähle eine klassische Funktion, keine Arrow Function. Hier in der **Methodenschreibweise** `sayName() { … }`, der Kurzform von `sayName: function () { … }`. Bezüglich `this` verhält sie sich genau gleich wie eine klassische Funktion:&#x20;
 
 ```javascript
 const user = {
