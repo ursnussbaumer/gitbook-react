@@ -1,6 +1,6 @@
 # Destructuring und Spread
 
-## Destructuring: Werte «auspacken»
+## Destructuring: Werte "auspacken"
 
 Mit Destructuring holst du Werte aus einem Objekt oder Array direkt in Variablen.
 
@@ -20,7 +20,7 @@ console.log(title);  // "Kino"
 
 ### Arrays
 
-Bei Arrays entscheidet die **Position**, nicht der Name:
+Hinweis: Bei Arrays entscheidet die Position, nicht der Name.
 
 ```javascript
 const farben = ["rot", "grün"];
@@ -33,7 +33,7 @@ Array-Destructuring wirst du in React bei **jedem** `useState` sehen:\
 `const [count, setCount] = useState(0);`
 {% endhint %}
 
-## Spread: Werte «ausbreiten»
+## Spread: Werte "ausbreiten"
 
 Die drei Punkte `...` kopieren alle Elemente eines Arrays oder alle Eigenschaften eines Objekts in ein **neues** Array bzw. Objekt.
 
@@ -48,5 +48,5 @@ const korrigiert = { ...expense, amount: 20 };
 ```
 
 {% hint style="warning" %}
-In React darf man Arrays und Objekte im State **nicht direkt verändern** (z.B. mit `push()`). Stattdessen erstellt man mit Spread eine neue Kopie. Mehr dazu im Kapitel *State und Listen*.
+In React darf man Arrays und Objekte im State **nicht direkt verändern** (z.B. mit `push()`). Stattdessen erstellt man mit Spread eine neue Kopie. Mehr dazu im Kapitel [_State und Listen_](../state-und-listen/).
 {% endhint %}

@@ -1,6 +1,6 @@
 # Module: import und export
 
-Ein React-Projekt besteht aus vielen kleinen Dateien. Damit eine Datei Code aus einer anderen verwenden kann, gibt es **Module** mit `export` und `import`.
+Ein React-Projekt besteht aus vielen kleinen Dateien. Damit eine Datei Code aus einer anderen Datei verwenden kann, gibt es **Module** mit `export` und `import`.
 
 ## Default-Export
 
@@ -46,5 +46,5 @@ import { useState } from 'react';
 ```
 
 {% hint style="info" %}
-**Faustregel:** Beginnt der Pfad mit `./` oder `../`, ist es eine eigene Datei. Sonst ist es ein installiertes Paket.
+**Faustregel:** Beginnt der import-Pfad mit `./` oder `../`, ist es eine eigene Datei,  sonst ist es ein installiertes Paket.
 {% endhint %}
