@@ -16,8 +16,21 @@ Alle vier Methoden erhalten eine Funktion (meist eine Arrow Function) als Parame
 ```javascript
 const preise = [10, 20, 30];
 const doppelt = preise.map((p) => p * 2);
-// [20, 40, 60]
+console.log(doppelt); // [20, 40, 60]
 ```
+
+<details>
+
+<summary>So sähe das gleiche Ergebnis mit einer klassischen Zählschleife programmiert aus:</summary>
+
+<pre class="language-javascript"><code class="lang-javascript"><strong>const doppelt = [];
+</strong>for (let i = 0; i &#x3C; preise.length; i++) {
+    doppelt.push(preise[i] * 2);
+}
+console.log(doppelt);   // [20, 40, 60]
+</code></pre>
+
+</details>
 
 ## filter(): Elemente auswählen
 
@@ -31,8 +44,24 @@ const ausgaben = [
 ];
 
 const freizeit = ausgaben.filter((a) => a.category === "Freizeit");
-// Kino und Bowling
+console.log(freizeit); // Kino und Bowling
 ```
+
+<details>
+
+<summary>So sähe das gleiche Ergebnis mit einer klassischen Zählschleife programmiert aus:</summary>
+
+```javascript
+const freizeit = [];
+for (let i = 0; i < ausgaben.length; i++) {
+  if (ausgaben[i].category === "Freizeit") {
+    freizeit.push(ausgaben[i]);
+  }
+}
+console.log(freizeit);
+```
+
+</details>
 
 ## sort(): Elemente sortieren
 
@@ -49,10 +78,10 @@ zahlen.sort((a, b) => a - b); // [1, 3, 8, 10]
 
 Ein vereinfachter Ablauf als Animation:&#x20;
 
-<div align="left"><figure><img src="../../.gitbook/assets/sort-beispiel.gif" alt="" width="200"><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../../.gitbook/assets/sort-beispiel.gif" alt="" width="300"><figcaption></figcaption></figure></div>
 
 {% hint style="warning" %}
-**Beachte**: `sort()` verändert das **ursprüngliche** Array! In React sortiert man darum eine Kopie: `const sortiert = [...zahlen].sort((a, b) => a - b);`
+**Beachte**: `sort()` **verändert das** **ursprüngliche** **Array!** In React sortiert man darum eine Kopie: `const sortiert = [...zahlen].sort((a, b) => a - b);`
 {% endhint %}
 
 ### localeCompare(): Texte vergleichen&#x20;
