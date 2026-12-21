@@ -46,7 +46,7 @@ createRoot(document.getElementById('root')).render(
 ```
 
 {% hint style="info" %}
-Erinnerst du dich an `document.getElementById()` aus dem DOM-Kapitel? In `index.html` steht nur ein einziges, leeres Element: `<div id="root">`. Alle Elemente, die du in `App.jsx` und den anderen Komponenten als JSX schreibst, erzeugt React und fügt sie in dieses Element ein. Du musst den DOM nie mehr selbst mit `createElement()` oder `appendChild()` verändern.
+Erinnerst du dich an `document.getElementById()` aus dem DOM-Kapitel im JavaScrit-GitBook? In `index.html` steht nur ein einziges, leeres Element: `<div id="root">`. Alle Elemente, die du in `App.jsx` und den anderen Komponenten als JSX schreibst, erzeugt React und fügt sie in dieses Element ein. Du musst den DOM nie mehr selbst mit `createElement()` oder `appendChild()` verändern.
 {% endhint %}
 
 **3. `src/App.jsx`** – die Hauptkomponente. Hier beginnt deine eigentliche Arbeit.
