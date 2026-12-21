@@ -1,5 +1,7 @@
 ---
-description: Lernzielkontrolle (Arrow Functions, Callbacks, Destructuring, Spread, Array-Methoden, Module).
+description: >-
+  Lernzielkontrolle (Arrow Functions, Callbacks, Destructuring, Spread,
+  Array-Methoden, Module).
 icon: golf-flag-hole
 ---
 
@@ -99,17 +101,19 @@ const { title, date } = transaction;
 
 {% tabs %}
 {% tab title="Aufgabe" %}
-Was steht nach dem Ausführen in `a` und in `b`?
+Was steht nach dem Ausführen in `a` in `b` und in `c`?
 
 ```javascript
 const a = ["x", "y"];
 const b = [...a, "z"];
+const c = ["w", ...b]
 ```
 {% endtab %}
 
 {% tab title="Lösung" %}
-`a` ist unverändert `["x", "y"]`.\
-`b` ist ein neues Array `["x", "y", "z"]`.
+`a` ist unverändert `["x", "y"]`\
+`b` ist ein neues Array `["x", "y", "z"]`\
+`c` ist ein neues Array `["w", "x", "y", "z"]`
 {% endtab %}
 {% endtabs %}
 
@@ -167,7 +171,9 @@ Weshalb schreibt man in React `[...liste].sort(...)` statt nur `liste.sort(...)`
 {% endtab %}
 
 {% tab title="Antwort" %}
-`sort()` verändert das ursprüngliche Array. In React darf der State aber nicht direkt verändert werden. Mit `[...liste]` wird zuerst eine Kopie erstellt, die dann gefahrlos sortiert werden kann.
+`sort()` verändert das ursprüngliche Array. In React darf der State aber nicht direkt verändert werden. Mit `[...liste]` wird zuerst eine Kopie erstellt, die dann gefahrlos sortiert werden kann.&#x20;
+
+Mehr Informationen zum State folgen im Kapitel [State und Listen](../state-und-listen/).
 {% endtab %}
 {% endtabs %}
 
@@ -175,7 +181,10 @@ Weshalb schreibt man in React `[...liste].sort(...)` statt nur `liste.sort(...)`
 
 {% tabs %}
 {% tab title="Frage" %}
-Die Datei `Summary.jsx` enthält `export default Summary;`. Die Datei `utils.js` enthält `export function formatChf(betrag) {...}`.\
+Die Datei `Summary.jsx` enthält `export default Summary;`.&#x20;
+
+Die Datei `utils.js` enthält `export function formatChf(betrag) {...}`.
+
 Wie importierst du beides in `App.jsx`?
 {% endtab %}
 

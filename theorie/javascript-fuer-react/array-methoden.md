@@ -97,15 +97,14 @@ daten.sort((a, b) => a.localeCompare(b)); // älteste zuerst
 
 `reduce()` fasst alle Elemente zu **einem einzigen Wert** zusammen, z.B. einer Summe. Der zweite Parameter (`0`) ist der Startwert.
 
-```javascript
-const ausgaben = [
+<pre class="language-javascript"><code class="lang-javascript">const ausgaben = [
   { title: "Kino", amount: 18, category: "Freizeit" },
   { title: "Pizza", amount: 22, category: "Essen" },
   { title: "Bowling", amount: 15, category: "Freizeit" },
 ];
 const total = ausgaben.reduce((summe, a) => summe + a.amount, 0);
-// 0 + 18 + 22 + 15 = 55
-```
+<strong>console.log(total); // 0 + 18 + 22 + 15 = 55
+</strong></code></pre>
 
 ## Methoden verketten
 

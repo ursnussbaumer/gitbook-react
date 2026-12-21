@@ -22,7 +22,7 @@ import Greeting from './Greeting.jsx';
 
 ## Benannte Exporte
 
-Eine Datei kann zusätzlich beliebig viele **benannte** Werte exportieren. Beim Import stehen diese in geschweiften Klammern und müssen genau gleich heissen.
+Eine Datei kann zusätzlich beliebig viele **benannte** Werte exportieren. Beim Import stehen diese in **geschweiften Klammern {}** und müssen genau gleich heissen.
 
 ```javascript
 // Datei: categories.js
