@@ -52,9 +52,9 @@ export default App
 ```
 {% endcode %}
 
-👀Schau jetzt in den Browser:  Die Seite zeigt neu deine Überschrift – ohne dass du den Browserinhalt neu laden musstest.
+👀Schau jetzt in den Browser: Die Seite zeigt neu deine Überschrift – ohne dass du den Browserinhalt neu laden musstest.
 
-## Schritt 5:&#x20;
+## Schritt 5:
 
 ✅ Lösche den gesamten Inhalt der Datei `src/App.css` (die Datei selbst bleibt bestehen), um Platz für deine eigenen Styles zu schaffen.
 
@@ -64,9 +64,9 @@ Im Browser ändert sich dadurch nichts: Die Regeln in `App.css` gehören zur Sta
 
 ## Schritt 6: Persönlich machen
 
-✅ Ändere die Überschrift so, dass dein Vorname darin steht, z.B. «Willkommen auf der Webseite von Lea!».&#x20;
+✅ Ändere die Überschrift so, dass dein Vorname darin steht, z.B. «Willkommen auf der Webseite von Lea!».
 
-✅ Füge in der Datei App.css einen Style für die Überschrift ein, z.B.&#x20;
+✅ Füge in der Datei App.css einen Style für die Überschrift ein, z.B.
 
 ```css
 h1 {
@@ -98,15 +98,15 @@ In der Datei `index.html`. Es ist das Element `<div id="root"></div>`.
 
 ## Zusatzaufgabe
 
-Erstelle mit `npm run build` die fertige Version deiner App und schau dir den Inhalt des neuen Ordners `dist` an. Starte sie anschliessend mit `npm run preview`.
+✅ Erstelle mit `npm run build` die fertige Version deiner App und schau dir den Inhalt des neuen Ordners `dist` an. Starte die App anschliessend mit `npm run preview`.
 
 Nach dem Build liegen im Ordner `dist` folgende Dateien:
 
-| Datei                      | Inhalt                                                                                                                                         |
-| -------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------- |
+| Datei                      | Inhalt                                                                                                                                             |
+| -------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `assets/index-….js`        | Die ganze App: deine Komponenten **und** React selbst, zusammengefasst und verkleinert. Das JSX ist dabei in normales JavaScript übersetzt worden. |
-| `assets/index-….css`       | Alle importierten Styles (`index.css`, `App.css`).                                                                                              |
-| `index.html`               | Die Startseite mit dem leeren `<div id="root">`. Sie lädt die JS- und die CSS-Datei.                                                            |
-| `favicon.svg`, `icons.svg` | Unverändert aus dem Ordner `public` kopiert.                                                                                                    |
+| `assets/index-….css`       | Alle importierten Styles (`index.css`, `App.css`).                                                                                                 |
+| `index.html`               | Die Startseite mit dem leeren `<div id="root">`. Sie lädt die JS- und die CSS-Datei.                                                               |
+| `favicon.svg`, `icons.svg` | Unverändert aus dem Ordner `public` kopiert.                                                                                                       |
 
-Die Zeichen nach `index-` sind zufällig und ändern sich bei jedem Build. Die JavaScript-Datei ist rund 200 kB gross, obwohl deine App nur aus ein paar Zeilen besteht – fast alles davon ist React.
+Die Zeichen nach `index-` sind zufällig und ändern sich bei jedem Build. Die JavaScript-Datei ist rund 200 KB gross, obwohl deine App nur aus ein paar Zeilen besteht – fast alles davon ist React.
