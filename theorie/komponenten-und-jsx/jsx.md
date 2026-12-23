@@ -10,20 +10,29 @@ const element = <h1 className="titel">Hallo React</h1>;
 
 Innerhalb von JSX kannst du mit `{ }` jeden JavaScript-**Ausdruck** einfügen: Variablen, Berechnungen, Funktionsaufrufe.
 
+{% code title="App.jsx" %}
 ```jsx
-const name = "Lea";
-const jahr = 2026;
+import './App.css'
 
-return (
-  <p>
-    Hallo {name}, du wirst dieses Jahr {jahr - 2010} Jahre alt.
-    Heute ist {new Date().toLocaleDateString('de-CH')}.
-  </p>
-);
+function App() 
+{
+  const titel = 'Hallo Lea!'; 
+  const jahr = 2027; 
+  
+  return (
+    <main>
+      <h1>{titel}</h1>
+      <p>Heute ist der {new Date().toLocaleDateString('de-CH')}.</p>
+      <p>Du wirst dieses Jahr {jahr - 2010} Jahre alt.</p>
+    </main>
+  )
+}
+export default App
 ```
+{% endcode %}
 
-{% hint style="warning" %}
-In `{ }` darf nur ein **Ausdruck** stehen, also etwas, das einen Wert ergibt. Anweisungen wie `if` oder `for` funktionieren dort nicht. Wie man trotzdem Bedingungen und Listen darstellt, lernst du in den Kapiteln *State und Listen* sowie *Bedingtes Rendern*.
+{% hint style="info" %}
+In `{ }` darf nur ein **Ausdruck** stehen, also **etwas, das einen Wert ergibt**. Anweisungen wie `if` oder `for` funktionieren dort nicht. Wie man trotzdem Bedingungen und Listen darstellt, lernst du in den Kapiteln _State und Listen_ sowie _Bedingtes Rendern_.
 {% endhint %}
 
 ## Die JSX-Regeln
@@ -32,7 +41,7 @@ JSX ist strenger als HTML. Diese vier Regeln musst du kennen:
 
 ### 1. Nur ein äusseres Element
 
-Eine Komponente darf nur **ein** Element zurückgeben. Brauchst du mehrere, packst du sie in ein `div` oder in ein leeres **Fragment** `<> </>`:
+☝️Eine Komponente darf nur **ein** Element zurückgeben. Brauchst du mehrere, packst du sie in ein `div` , `<main>` (wie im Beispiel oben) oder aber in ein leeres **Fragment** `<> </>`:
 
 ```jsx
 return (
@@ -45,11 +54,11 @@ return (
 
 ### 2. Alle Tags schliessen
 
-Auch Elemente ohne Inhalt müssen geschlossen werden: `<img />`, `<br />`, `<input />`.
+☝️Auch Elemente ohne Inhalt müssen geschlossen werden: `<img />`, `<br />`, `<input />`.
 
 ### 3. className statt class
 
-`class` ist in JavaScript ein reserviertes Wort. In JSX schreibst du deshalb `className`:
+☝️`class` ist in JavaScript ein reserviertes Wort. In JSX schreibst du deshalb `className`:
 
 ```jsx
 <p className="hinweis">Achtung!</p>
@@ -57,11 +66,11 @@ Auch Elemente ohne Inhalt müssen geschlossen werden: `<img />`, `<br />`, `<inp
 
 ### 4. camelCase für Attribute
 
-Attribute mit Bindestrich oder Events werden in camelCase geschrieben, z.B. `onClick` statt `onclick` oder `htmlFor` statt `for`.
+☝️Attribute mit Bindestrich oder Events werden in camelCase geschrieben, z.B. `onClick` statt `onclick` oder `htmlFor` statt `for`.
 
 ## Kommentare
 
-Kommentare in JSX stehen in geschweiften Klammern:
+☝️Kommentare in JSX stehen in geschweiften Klammern:
 
 ```jsx
 {/* Das ist ein Kommentar */}
