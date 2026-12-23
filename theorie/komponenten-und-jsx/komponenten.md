@@ -72,7 +72,7 @@ App
 
 ## Komponenten stylen
 
-Normale CSS-Dateien kannst du direkt in eine Komponente importieren. Die Klassen vergibst du mit `className`:
+Normale CSS-Dateien kannst du direkt in eine Komponente importieren. Die Klassen vergibst du mit `className`.
 
 {% code title="src/components/Greeting.jsx" %}
 ```jsx
@@ -87,11 +87,11 @@ function Greeting() {
 {% code title="src/components/Greeting.css" %}
 ```css
 .greeting {
-  color: #0aa5c9;
+  color: magenta;
 }
 ```
 {% endcode %}
 
-{% hint style="info" %}
+{% hint style="danger" %}
 Achtung: Eine importierte CSS-Datei gilt für die **ganze** App, nicht nur für die Komponente. Verwende deshalb eindeutige Klassennamen.
 {% endhint %}
