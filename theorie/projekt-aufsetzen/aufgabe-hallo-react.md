@@ -99,3 +99,14 @@ In der Datei `index.html`. Es ist das Element `<div id="root"></div>`.
 ## Zusatzaufgabe
 
 Erstelle mit `npm run build` die fertige Version deiner App und schau dir den Inhalt des neuen Ordners `dist` an. Starte sie anschliessend mit `npm run preview`.
+
+Nach dem Build liegen im Ordner `dist` folgende Dateien:
+
+| Datei                      | Inhalt                                                                                                                                         |
+| -------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------- |
+| `assets/index-….js`        | Die ganze App: deine Komponenten **und** React selbst, zusammengefasst und verkleinert. Das JSX ist dabei in normales JavaScript übersetzt worden. |
+| `assets/index-….css`       | Alle importierten Styles (`index.css`, `App.css`).                                                                                              |
+| `index.html`               | Die Startseite mit dem leeren `<div id="root">`. Sie lädt die JS- und die CSS-Datei.                                                            |
+| `favicon.svg`, `icons.svg` | Unverändert aus dem Ordner `public` kopiert.                                                                                                    |
+
+Die Zeichen nach `index-` sind zufällig und ändern sich bei jedem Build. Die JavaScript-Datei ist rund 200 kB gross, obwohl deine App nur aus ein paar Zeilen besteht – fast alles davon ist React.
