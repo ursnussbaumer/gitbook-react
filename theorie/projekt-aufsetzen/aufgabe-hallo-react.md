@@ -54,6 +54,10 @@ export default App
 
 ✅ Lösche den gesamten Inhalt der Datei `src/App.css` (die Datei selbst bleibt bestehen).
 
+{% hint style="info" %}
+Im Browser ändert sich dadurch nichts: Die Regeln in `App.css` gehören zur Startseite der Vite-Vorlage, die du eben ersetzt hast. Du räumst sie weg, damit `App.css` leer ist für deine eigenen Styles.
+{% endhint %}
+
 Schau in den Browser: Die Seite zeigt jetzt deine Überschrift – ohne dass du neu laden musstest.
 
 ## Schritt 5: Persönlich machen
