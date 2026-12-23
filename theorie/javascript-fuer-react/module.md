@@ -46,7 +46,7 @@ import { useState } from 'react';
 ```
 
 {% hint style="info" %}
-**Faustregel:** Beginnt der import-Pfad mit `./` oder `../`, ist es eine eigene Datei,  sonst ist es ein installiertes Paket.
+**Faustregel:** Beginnt der import-Pfad mit `./` oder `../`, ist es eine eigene Datei, sonst ist es ein installiertes Paket.
 {% endhint %}
 
 ## Import ohne from: Dateien nur einbinden
@@ -57,7 +57,7 @@ In einem React-Projekt findest du auch Imports ohne Namen und ohne `from`, z.B. 
 import './index.css';
 ```
 
-Hier wird nichts übernommen, es entsteht also keine Variable. Die Datei wird nur **eingebunden**. Man spricht von einem *Side-Effect-Import* (Import wegen seiner Wirkung).
+Hier wird nichts übernommen, es entsteht also keine Variable. Die Datei wird nur **eingebunden**. Man spricht von einem _Side-Effect-Import_ (Import wegen seiner Wirkung).
 
 Bei CSS-Dateien sorgt **Vite** dafür, dass die Styles in die Seite eingefügt werden – ähnlich wie mit `<link rel="stylesheet">` im HTML, nur aus dem JavaScript heraus. So kann jede Komponente ihre eigene CSS-Datei importieren:
 
@@ -72,13 +72,21 @@ Dass man CSS-Dateien so importieren kann, ist eine Funktion von **Vite**. Reines
 
 ### Mit oder ohne from?
 
-| Du willst …                                               | Schreibweise                                            |
-| --------------------------------------------------------- | ------------------------------------------------------- |
-| einen Wert verwenden (Komponente, Funktion, Variable)      | `import Name from '…'` oder `import { name } from '…'`  |
-| eine Datei nur einbinden (z.B. CSS)                        | `import '…'`                                            |
-
-`from` brauchst du also immer dann, wenn du aus der anderen Datei **etwas übernehmen** willst. Vor `from` steht der Name, unter dem der Wert in deiner Datei verfügbar ist.
+| Du willst …                                             | Schreibweise                                           |
+| ------------------------------------------------------- | ------------------------------------------------------ |
+| Einen Wert verwenden (Komponente, Funktion, Variable).  | `import Name from '…'` oder `import { name } from '…'` |
+| Eine Datei nur einbinden (z.B. CSS)                     | `import '…'`                                           |
 
 {% hint style="info" %}
-Bilder importierst du **mit** `from`: `import logo from './assets/logo.png';`. In `logo` steht dann die Adresse des Bildes, die du in `<img src={logo} />` verwenden kannst.
+`from` brauchst du also immer dann, wenn du aus der anderen Datei **etwas übernehmen** willst. Vor `from` steht dann der Name, unter dem der Wert in deiner Datei verfügbar ist.
 {% endhint %}
+
+### Bilder importieren
+
+Bilder importierst du **mit** `from`. &#x20;
+
+```jsx
+import logo from './assets/logo.png';
+```
+
+In `logo` steht dann die Adresse des Bildes, die du in `<img src={logo} />` verwenden kannst.
