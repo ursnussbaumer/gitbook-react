@@ -52,19 +52,29 @@ export default App
 ```
 {% endcode %}
 
-✅ Lösche den gesamten Inhalt der Datei `src/App.css` (die Datei selbst bleibt bestehen).
+👀Schau jetzt in den Browser:  Die Seite zeigt neu deine Überschrift – ohne dass du den Browserinhalt neu laden musstest.
+
+## Schritt 5:&#x20;
+
+✅ Lösche den gesamten Inhalt der Datei `src/App.css` (die Datei selbst bleibt bestehen), um Platz für deine eigenen Styles zu schaffen.
 
 {% hint style="info" %}
 Im Browser ändert sich dadurch nichts: Die Regeln in `App.css` gehören zur Startseite der Vite-Vorlage, die du eben ersetzt hast. Du räumst sie weg, damit `App.css` leer ist für deine eigenen Styles.
 {% endhint %}
 
-Schau in den Browser: Die Seite zeigt jetzt deine Überschrift – ohne dass du neu laden musstest.
+## Schritt 6: Persönlich machen
 
-## Schritt 5: Persönlich machen
+✅ Ändere die Überschrift so, dass dein Vorname darin steht, z.B. «Willkommen auf der Webseite von Lea!».&#x20;
 
-✅ Ändere die Überschrift so, dass dein Vorname darin steht, z.B. «Hallo Lea!», und ergänze einen zweiten Absatz mit deinem Lehrbetrieb.
+✅ Füge in der Datei App.css einen Style für die Überschrift ein, z.B.&#x20;
 
-* Beantworte zum Abschluss die folgenden Fragen.
+```css
+h1 {
+    color: darkcyan;
+}
+```
+
+## Beantworte zum Abschluss folgende Fragen
 
 {% tabs %}
 {% tab title="⁉️Frage 1" %}
@@ -78,7 +88,7 @@ Der Dev-Server von Vite erkennt Änderungen an den Dateien und aktualisiert die 
 
 {% tabs %}
 {% tab title="⁉️Frage 2" %}
-In welcher Datei steht das HTML-Element, in dem React die ganze App anzeigt, und wie lautet seine id?
+In welcher Datei steht das HTML-Element, in dem React die ganze App einfügt, und wie lautet seine id?
 {% endtab %}
 
 {% tab title="Antwort" %}
