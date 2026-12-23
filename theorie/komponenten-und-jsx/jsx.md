@@ -56,17 +56,29 @@ return (
 
 ☝️Auch Elemente ohne Inhalt müssen geschlossen werden: `<img />`, `<br />`, `<input />`.
 
-### 3. className statt class
+### 3. className und htmlFor
 
-☝️`class` ist in JavaScript ein reserviertes Wort. In JSX schreibst du deshalb `className`:
+☝️`class` und `for` sind in JavaScript reservierte Wörter (für Klassen bzw. die `for`-Schleife). In JSX heissen die beiden Attribute deshalb `className` und `htmlFor`:
 
 ```jsx
 <p className="hinweis">Achtung!</p>
+
+<label htmlFor="email">E-Mail</label>
+<input id="email" />
 ```
 
 ### 4. camelCase für Attribute
 
-☝️Attribute mit Bindestrich oder Events werden in camelCase geschrieben, z.B. `onClick` statt `onclick` oder `htmlFor` statt `for`.
+☝️Attribute, die in HTML aus mehreren Wörtern bestehen, werden in JSX in camelCase geschrieben. Das betrifft:
+
+* **Events:** `onClick` statt `onclick`, `onChange` statt `onchange`
+* **zusammengesetzte Attribute:** `tabIndex` statt `tabindex`, `maxLength` statt `maxlength`, `readOnly` statt `readonly`
+
+```jsx
+<input maxLength={20} readOnly onChange={handleChange} />
+```
+
+Ausnahme: Attribute, die mit `aria-` (Barrierefreiheit) oder `data-` (eigene Daten) beginnen, schreibst du wie in HTML mit Bindestrich, z.B. `aria-label` oder `data-id`.
 
 ## Kommentare
 
